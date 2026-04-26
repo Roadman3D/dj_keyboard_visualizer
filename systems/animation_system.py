@@ -1,8 +1,7 @@
 class AnimationSystem:
     """Заготовка.
-
-    Сейчас update находится внутри каждого объекта.
-    Позже можно вынести общую логику анимации сюда.
+    Currently update is inside every object.
+    Theoretically could be moved and implemented here.
     """
 
     pass

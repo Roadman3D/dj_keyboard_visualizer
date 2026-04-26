@@ -4,7 +4,7 @@ from visuals.background import AnimatedBackground
 
 
 class Renderer:
-    """Отрисовщик сцены."""
+    """Renders the scene:"""
 
     def __init__(self, screen: pygame.Surface, config: dict) -> None:
         self.screen = screen

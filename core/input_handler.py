@@ -13,7 +13,7 @@ class KeyHoldState:
 
 @dataclass
 class InputFrame:
-    """Результат обработки ввода за один кадр."""
+    """Results from input from a frame"""
 
     instant_spawn_keys: list[int] = field(default_factory=list)
     held_spawn_keys: list[int] = field(default_factory=list)
@@ -25,11 +25,12 @@ class InputFrame:
 
 
 class InputHandler:
-    """Отдельный обработчик ввода.
+    """Seperate input handler.
 
+    Currently works with the keyboard.
+    In the future MIDI/DJ-controller can be added,
+    without changing SpawnSystem and visual objects.
     Сейчас он работает с клавиатурой.
-    В будущем вместо клавиш сюда можно добавить MIDI/DJ-контроллер,
-    а SpawnSystem и визуальные объекты менять не придётся.
     """
 
     def __init__(self, config: dict) -> None:

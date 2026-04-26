@@ -12,7 +12,7 @@ from visuals.text_object import TextObject
 
 
 class SpawnSystem:
-    """Создаёт визуальные объекты по входным событиям."""
+    """Creates visual objects from keyboard input"""
 
     def __init__(self, config: dict) -> None:
         self.config = config
