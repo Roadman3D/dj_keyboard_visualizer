@@ -1,0 +1,187 @@
+{
+  "window": {
+    "width": 1920,
+    "height": 1080,
+    "fullscreen": false,
+    "fps": 60,
+    "title": "Keyboard VJ Visualizer - Stage 8",
+    "use_current_display_size": true,
+    "windowed_resolutions": [
+      [
+        1280,
+        720
+      ],
+      [
+        1600,
+        900
+      ],
+      [
+        1920,
+        1080
+      ]
+    ],
+    "current_windowed_resolution_index": 2,
+    "active_width": 1920,
+    "active_height": 1080
+  },
+  "input": {
+    "long_press_threshold_sec": 0.35,
+    "hold_spawn_start_delay_sec": 0.25,
+    "hold_spawn_interval_sec": 0.11
+  },
+  "visuals": {
+    "max_objects": 50,
+    "spawn_position_mode": "random",
+    "default_palette": "mono_soft",
+    "palettes": {
+      "neon_night": [
+        "#00F5FF",
+        "#FF2BD6",
+        "#F9F871",
+        "#7CFF6B"
+      ],
+      "warm_fire": [
+        "#FF4500",
+        "#FF8C00",
+        "#FFD700",
+        "#FF1493"
+      ],
+      "cold_wave": [
+        "#001F54",
+        "#034078",
+        "#1282A2",
+        "#FEFCFB"
+      ],
+      "mono_soft": [
+        "#F8F8FF",
+        "#D8DEE9",
+        "#BFC7D5",
+        "#8F9BAE"
+      ],
+      "acid_lime": [
+        "#111111",
+        "#39FF14",
+        "#B6FF00",
+        "#00FFAA"
+      ]
+    },
+    "object_lifetime": {
+      "min": 1.1,
+      "max": 3.0
+    },
+    "object_size": {
+      "min": 34,
+      "max": 111.0
+    },
+    "movement_speed": {
+      "min": 35,
+      "max": 115
+    },
+    "rotation_speed": {
+      "min": -145,
+      "max": 145
+    },
+    "flicker": {
+      "enabled": true,
+      "strength": 0.12,
+      "speed_min": 5.0,
+      "speed_max": 12.0
+    },
+    "shake": {
+      "enabled": true,
+      "max_pixels": 5
+    }
+  },
+  "background": {
+    "enabled": true,
+    "low_resolution_width": 180,
+    "low_resolution_height": 100,
+    "animation_speed": 0.45,
+    "zoom": 2.6,
+    "wave_strength": 0.33,
+    "wave_speed": 1.15,
+    "color_shift_speed": 0.16,
+    "brightness": 0.79,
+    "contrast": 1.25,
+    "vignette_strength": 0.42,
+    "pulse_strength": 0.06,
+    "pseudo_music_enabled": false
+  },
+  "bindings": {
+    "w": {
+      "type": "text",
+      "value": "W"
+    },
+    "a": {
+      "type": "text",
+      "value": "A"
+    },
+    "s": {
+      "type": "text",
+      "value": "S"
+    },
+    "d": {
+      "type": "text",
+      "value": "D"
+    },
+    "up": {
+      "type": "shape",
+      "value": "circle"
+    },
+    "down": {
+      "type": "shape",
+      "value": "square"
+    },
+    "left": {
+      "type": "shape",
+      "value": "triangle"
+    },
+    "right": {
+      "type": "shape",
+      "value": "diamond"
+    },
+    "g": {
+      "type": "image",
+      "value": "assets/images/penguin_2.jpeg"
+    }
+  },
+  "ui": {
+    "enabled": true,
+    "start_visible": false,
+    "panel_width": 500,
+    "panel_alpha": 218,
+    "bindings_per_page": 7
+  },
+  "audio": {
+    "enabled": true,
+    "input_mode": "microphone",
+    "sample_rate": 44100,
+    "block_size": 1024,
+    "volume_smoothing": 0.18,
+    "beat_sensitivity": 1.55,
+    "beat_cooldown_sec": 0.22,
+    "silence_floor": 0.012,
+    "debug": true
+  },
+  "sound_reactivity": {
+    "enabled": true,
+    "object_shake_enabled": true,
+    "object_shake_max_pixels": 5,
+    "object_scale_enabled": true,
+    "object_scale_strength": 0.3,
+    "object_flicker_enabled": true,
+    "object_flicker_strength": 0.22,
+    "background_enabled": true,
+    "background_volume_strength": 0.75,
+    "background_beat_strength": 1.0
+  },
+  "binding_editor": {
+    "default_shape": "circle",
+    "available_shapes": [
+      "circle",
+      "square",
+      "triangle",
+      "diamond"
+    ]
+  }
+}
